@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "cd891a34909d0697",
+        "id": "086c3223659abcf7",
         "type": "tabs",
         "children": [
           {
-            "id": "31d8ee33bab98281",
+            "id": "16055507e981cb82",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -80,7 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 249.5
   },
   "right": {
     "id": "b63636f64d9d878c",
@@ -142,13 +142,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "机械原理/平面机构的结构分析.md",
+                "file": "数值计算期末复习知识点总结.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "平面机构的结构分析 的大纲"
+              "title": "大纲"
             }
           },
           {
@@ -180,8 +180,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "31d8ee33bab98281",
+  "active": "12024ea4a64f20f7",
   "lastOpenFiles": [
+    "大学物理（下）复习.md",
+    "未命名.base",
+    "DATA BASE.base",
+    "数值计算期末复习知识点总结.md",
     "机械制造基础/金属切削加工基础.md",
     "Pasted image 20261123085505.png",
     "Pasted image 20261120012520.png",
@@ -207,14 +211,12 @@
     "大学物理/13. 恒稳电流的磁场.md",
     "大学物理/12. 静电场中的导体和电介质.md",
     "大学物理/11. 真空中的静电场.md",
-    "大学物理（下）复习.md",
     "机械原理/平面机构的结构分析.md",
     "机械原理/轮系.md",
     "机械原理/齿轮机构 及其设计.md",
     "大学物理/15. 狭义相对论基础.md",
     "大学物理/15 狭义相对论基础.md",
     "大学物理/16. 量子物理基础.md",
-    "大学物理/16量子物理基础.md",
     "大学物理/assets/Pasted image 20260120092331.png",
     "电工学/assets/Pasted image 20260115204501.png",
     "电工学/assets/Pasted image 20260115125943.png",
@@ -222,10 +224,8 @@
     "电工学/assets/Pasted image 20260115125126.png",
     "ANSYS仿真笔记/assets",
     "ANSYS仿真笔记",
-    "DATA BASE.base",
     "Ubuntu/assets/images",
     "Ubuntu/assets",
-    "Ubuntu",
-    "Background"
+    "Ubuntu"
   ]
 }
